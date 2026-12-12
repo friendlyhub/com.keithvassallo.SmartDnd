@@ -152,8 +152,8 @@
       "name": "smart-dnd",
       "sources": [
         {
-          "commit": "33cf56ed7fd343f0fbc8fd2907b33ed7653f87bb",
-          "tag": "v0.1.1",
+          "commit": "f162953f338c4e5d676181c3a239d930bf6a4e08",
+          "tag": "v0.1.2",
           "type": "git",
           "url": "https://github.com/keithvassallomt/smart-dnd-linux.git"
         },
